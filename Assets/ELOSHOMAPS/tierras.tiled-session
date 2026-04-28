@@ -1,0 +1,117 @@
+{
+    "Map/SizeTest": {
+        "height": 4300,
+        "width": 2
+    },
+    "activeFile": "",
+    "expandedProjectPaths": [
+        "."
+    ],
+    "file.lastUsedOpenFilter": "Tiled Projects (*.tiled-project)",
+    "fileStates": {
+        "": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "Inner.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "Overworld.tsx": {
+            "scaleInDock": 2,
+            "scaleInEditor": 1
+        },
+        "mapa1.tmx": {
+            "scale": 1,
+            "selectedLayer": 4,
+            "viewCenter": {
+                "x": 136,
+                "y": 305.5
+            }
+        },
+        "mapa1.tmx#Inner": {
+            "scaleInDock": 0.75
+        },
+        "mapa1.tmx#Overworld": {
+            "scaleInDock": 1.5,
+            "scaleInEditor": 1
+        },
+        "mapa1.tmx#tiles1": {
+            "scaleInDock": 1.5,
+            "scaleInEditor": 1
+        },
+        "nivel1.JSON": {
+            "scale": 1,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 368.5,
+                "y": 161.5
+            }
+        },
+        "nivel1.JSON#Inner": {
+            "scaleInDock": 0.75
+        },
+        "nivel1.JSON#Overworld": {
+            "scaleInDock": 1
+        },
+        "nivel1.JSON#tiles1": {
+            "scaleInDock": 2
+        },
+        "nivel1.json": {
+            "scale": 3,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 679.5,
+                "y": 106.83333333333331
+            }
+        },
+        "nivel1.json#Inner": {
+            "scaleInDock": 1
+        },
+        "nivel1.json#Overworld": {
+            "scaleInDock": 1
+        },
+        "nivel1.json#Overworldbai": {
+            "scaleInDock": 1
+        },
+        "nivel1.json#tiles1": {
+            "scaleInDock": 1
+        },
+        "snow-expansion.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "tiles1.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        }
+    },
+    "last.exportedFilePath": "C:/Users/Allan Irineo/EL_OSHO/Assets/ELOSHOMAPS",
+    "last.externalTilesetPath": "C:/Users/Allan Irineo/EL_OSHO/Assets/Sprites",
+    "last.imagePath": "C:/Users/Allan Irineo/EL_OSHO/Assets/ELOSHOMAPS",
+    "map.height": 50,
+    "map.lastUsedExportFilter": "JSON map files (*.tmj *.json)",
+    "map.lastUsedFormat": "tmx",
+    "map.tileHeight": 16,
+    "map.tileWidth": 16,
+    "map.width": 50,
+    "openFiles": [
+    ],
+    "project": "tierras.tiled-project",
+    "property.type": "bool",
+    "recentFiles": [
+        "mapa1.tmx",
+        "nivel1.json",
+        "Overworld.tsx",
+        "Inner.tsx",
+        "snow-expansion.tsx",
+        "tiles1.tsx",
+        "nivel1.JSON"
+    ],
+    "tileset.lastUsedFilter": "Todos los archivos (*)",
+    "tileset.lastUsedFormat": "tsx",
+    "tileset.tileSize": {
+        "height": 16,
+        "width": 16
+    }
+}

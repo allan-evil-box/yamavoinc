@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+<head>
+     <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: #1a1a2e;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            overflow: hidden;
+            color: #e6e6e6;
+        }
+        #game-container {
+            position: relative;
+            width: 1000px;
+            margin: 20px auto;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.7);
+        }
+        #title {
+            text-align: center;
+            font-size: 28px;
+            margin: 15px 0;
+            color: #f8b500;
+            text-shadow: 0 0 10px rgba(248, 181, 0, 0.5);
+        }
+        #info-panel {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            background: rgba(0, 0, 0, 0.7);
+            padding: 15px;
+            border-radius: 10px;
+            border: 2px solid #f8b500;
+            max-width: 300px;
+            z-index: 10;
+        }
+        #controls {
+            position: absolute;
+            bottom: 20px;
+            right: 20px;
+            background: rgba(0, 0, 0, 0.7);
+            padding: 15px;
+            border-radius: 10px;
+            border: 2px solid #f8b500;
+            z-index: 10;
+        }
+        h2 {
+            color: #f8b500;
+            margin-top: 0;
+            border-bottom: 1px solid #f8b500;
+            padding-bottom: 5px;
+        }
+        .highlight {
+            color: #4ecca3;
+            font-weight: bold;
+        }
+        .cell-info {
+            margin: 10px 0;
+        }
+        .enemy {
+            display: inline-block;
+            width: 12px;
+            height: 12px;
+            background: #ff6b6b;
+            border-radius: 50%;
+            margin-right: 5px;
+        }
+        .item {
+            display: inline-block;
+            width: 12px;
+            height: 12px;
+            background: #4ecdc4;
+            border-radius: 2px;
+            margin-right: 5px;
+        }
+        .stats {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 10px;
+        }
+        .stat {
+            background: rgba(78, 204, 163, 0.2);
+            padding: 5px 10px;
+            border-radius: 5px;
+            text-align: center;
+            flex: 1;
+            margin: 0 5px;
+        }
+    </style>
+    <meta charset="UTF-8">
+    <title>Eloshoo</title>
+    <script src="https://cdn.jsdelivr.net/npm/phaser@3.60.0/dist/phaser.min.js"></script>
+    <script src="https://cdn.socket.io/4.5.4/socket.io.min.js"></script>
+    <script src="game.js"></script>
+</head>
+<body>
+       <div id="title">El Osho</div>
+    <div id="game-container"></div>
+    
+    <div id="info-panel">
+        <h2>Información de Celda</h2>
+        <div class="cell-info">Celda actual: <span id="cell-coords" class="highlight">(0,0)</span></div>
+        <div class="cell-info">Tipo: <span id="cell-type" class="highlight">Plaza Central</span></div>
+        <div class="cell-info">
+            Enemigos: 
+            <span id="cell-enemies">
+                <span class="enemy"></span>
+                <span class="enemy"></span>
+                <span class="enemy"></span>
+            </span>
+        </div>
+        <div class="cell-info">
+            Objetos: 
+            <span id="cell-items">
+                <span class="item"></span>
+                <span class="item"></span>
+            </span>
+        </div>
+        <div class="stats">
+            <div class="stat">Nivel: <span class="highlight">1</span></div>
+            <div class="stat">Vida: <span class="highlight">100</span></div>
+        </div>
+    </div>
+    
+    <div id="controls">
+        <h2>Controles</h2>
+        <p>Movimiento: <span class="highlight">Teclas Direccionales</span></p>
+        <p>Ataque: <span class="highlight">Barra Espaciadora</span></p>
+        <p>Transición entre celdas: <span class="highlight">Acércate a los bordes</span></p>
+    </div>
+   <!-- <div id="game-container"></div> -->
+</body>
+</html>

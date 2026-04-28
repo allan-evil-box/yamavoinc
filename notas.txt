@@ -1,0 +1,2 @@
+Listener para pyton y ejecutar el servidor en la locacion 
+python -m http.server 8000
